@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopta - Patitas Felices</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <h1>🐾 Patitas Felices 🐾</h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="mascotas.html" class="active">Adoptar</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="catalog-container">
+        <section class="catalog-intro">
+            <h2>Nuestros Huéspedes</h2>
+            <p>Filtra por especie y encuentra a tu compañero ideal.</p>
+            
+            <div class="filter-buttons">
+                <button class="btn-filter active" onclick="filtrarMascotas('todos')">Todos</button>
+                <button class="btn-filter" onclick="filtrarMascotas('perro')"> Perritos</button>
+                <button class="btn-filter" onclick="filtrarMascotas('gato')"> Gatitos</button>
+            </div>
+        </section>
+
+        <section class="grid-mascotas">
+            
+            <article class="tarjeta-mascota" data-especie="perro">
+                <img src="image/Dokiii.png"  class="foto-mascota"> 
+                <div class="info-mascota">
+                    <h3>Doki</h3>
+                    <span class="tag">Adulto</span>
+                    <p>Es muy amoroso, le encanta jugar con su pelota. Su hobby favorito es tener buenas fotos.</p>
+                    <a href="contacto.html" class="btn-adoptar">Adoptar</a>
+                </div>
+            </article>
+
+            <article class="tarjeta-mascota" data-especie="perro">
+                <img src="image/milo.png"  class="foto-mascota"> 
+                <div class="info-mascota">
+                    <h3>Milo</h3>
+                    <span class="tag">Cachorro</span>
+                    <p>Es súper juguetón, le encanta correr en el parque y es muy sociable con niños.</p>
+                    <a href="contacto.html" class="btn-adoptar">Adoptar</a>
+                </div>
+            </article>
+
+            <article class="tarjeta-mascota" data-especie="gato">
+                <img src="image/luna.png"  class="foto-mascota">
+                    <div class="info-mascota">
+                    <h3>Luna</h3>
+                    <span class="tag">Adulto</span>
+                    <p>Es una gatita tranquila, idónea para departamento. Le fascina dormir bajo el sol.</p>
+                    <a href="contacto.html" class="btn-adoptar">Adoptar</a>
+                </div>
+            </article>
+
+            <article class="tarjeta-mascota" data-especie="perro">
+                <img src="image/toby.png" class="foto-mascota">
+                <div class="info-mascota">
+                    <h3>Toby</h3>
+                    <span class="tag">Adulto</span>
+                    <p>Fiel guardián, rescatado de las calles. Busca un hogar espacioso y lleno de cariño.</p>
+                    <a href="contacto.html" class="btn-adoptar">Adoptar</a>
+                </div>
+            </article>
+
+            <article class="tarjeta-mascota" data-especie="gato">
+                <img src="image/michi.png" class="foto-mascota">
+                <div class="info-mascota">
+                    <h3>Oliver</h3>
+                    <span class="tag">Cachorro</span>
+                    <p>Un michi curioso y travieso. Necesita paciencia y muchos juguetes para entretenerse.</p>
+                    <a href="contacto.html" class="btn-adoptar">Adoptar</a>
+                </div>
+            </article>
+
+            <article class="tarjeta-mascota" data-especie="gato">
+                <img src="image/Lili.png" class="foto-mascota">
+                <div class="info-mascota">
+                    <h3>Lili</h3>
+                    <span class="tag">Cachorro</span>
+                    <p>Una gatita que le encanta mucho la atención de sus dueños. Necesita tiempo y muchos amor.</p>
+                    <a href="contacto.html" class="btn-adoptar">Adoptar</a>
+                </div>
+            </article>
+
+
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Patitas Felices.</p>
+    </footer>
+
+    <script src="javaScript/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Adopción - Patitas Felices</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <h1>🐾 Patitas Felices 🐾</h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="mascotas.html">Adoptar</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="form-container">
+        <section class="form-box">
+            <h2>Solicitud de Adopción</h2>
+            <p>Estás a un paso de cambiar una vida. Por favor, completa tus datos con honestidad.</p>
+            
+            <div id="error-summary" class="error-box" style="display: none;"></div>
+
+            <form id="adoption-form" novalidate>
+                <div class="input-group">
+                    <label for="nombre">Nombre Completo *</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre y apellido">
+                    <span class="error-message" id="error-nombre"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="correo">Correo Electrónico *</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+                    <span class="error-message" id="error-correo"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="interes">¿En quién estás interesado? *</label>
+                    <select id="interes" name="interes">
+                        <option value="">-- Selecciona una opción --</option>
+                        <option value="doki">Doki (Perrito Adulto)</option>
+                        <option value="milo">Milo (Perrito Cachorro)</option>
+                        <option value="luna">Luna (Gatita Adulta)</option>
+                        <option value="toby">Toby (Perrito Adulto)</option>
+                        <option value="oliver">Oliver (Gatito Bebé)</option>
+                        <option value="lili">Lili (Gatita Bebé)</option>
+                        <option value="otro">Cualquiera que necesite amor</option>
+                    </select>
+                    <span class="error-message" id="error-interes"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="mensaje">¿Por qué deseas adoptar a esta mascota? *</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos un poco sobre tu hogar y tu experiencia con mascotas..."></textarea>
+                    <span class="error-message" id="error-mensaje"></span>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Solicitud</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Patitas Felices.</p>
+    </footer>
+
+    <script src="javaScript/main.js"></script>
+</body>
+</html>
